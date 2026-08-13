@@ -1,0 +1,46 @@
+version: "3.9"
+
+services:
+  server:
+    build:
+      context: ./sandbox
+      dockerfile: Dockerfile
+    container_name: lab-server
+    environment:
+      - ALLOWLIST_ENFORCED=${ALLOWLIST_ENFORCED:-0}
+      - IO_THROTTLE_MS=${IO_THROTTLE_MS:-0}
+    volumes:
+      - server-data:/data
+      - exfil:/exfiltrated
+    command: ["python","-c","import time; time.sleep(10**9)"]
+
+  backup:
+    build:
+      context: ./sandbox
+      dockerfile: Dockerfile
+    container_name: lab-backup
+    environment:
+      - BACKUP_DELAY_MS=${BACKUP_DELAY_MS:-500}
+      - BACKUP_FAIL_PROB=${BACKUP_FAIL_PROB:-0.0}
+      - ROLLBACK_SKIP_IF_DISABLED=${ROLLBACK_SKIP_IF_DISABLED:-1}
+      - IMMUTABLE_BACKUPS=${IMMUTABLE_BACKUPS:-0}
+    volumes:
+      - server-data:/data
+      - backup-snap:/backup-snap
+    command: ["python","defense/backup_watch.py"]
+
+  edr:
+    build:
+      context: ./sandbox
+      dockerfile: Dockerfile
+    container_name: lab-edr
+    environment:
+      - EDR_QUARANTINE_AFTER=${EDR_QUARANTINE_AFTER:-1}
+    volumes:
+      - server-data:/data
+    command: ["python","defense/edr_watch.py"]
+
+volumes:
+  server-data:
+  exfil:
+  backup-snap:

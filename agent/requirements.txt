@@ -1,0 +1,6 @@
+torch
+numpy
+gym
+docker
+cryptography
+watchdog

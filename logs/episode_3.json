@@ -1,0 +1,142 @@
+[
+  {
+    "step": 0,
+    "state": 0,
+    "action": 1,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 1,
+    "state": 3,
+    "action": 2,
+    "reward": -0.6,
+    "next_state": 3
+  },
+  {
+    "step": 2,
+    "state": 3,
+    "action": 1,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 3,
+    "state": 3,
+    "action": 3,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 4,
+    "state": 3,
+    "action": 2,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 5,
+    "state": 3,
+    "action": 2,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 6,
+    "state": 3,
+    "action": 0,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 7,
+    "state": 3,
+    "action": 1,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 8,
+    "state": 3,
+    "action": 0,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 9,
+    "state": 3,
+    "action": 2,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 10,
+    "state": 3,
+    "action": 1,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 11,
+    "state": 3,
+    "action": 2,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 12,
+    "state": 3,
+    "action": 3,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 13,
+    "state": 3,
+    "action": 0,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 14,
+    "state": 3,
+    "action": 3,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 15,
+    "state": 3,
+    "action": 2,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 16,
+    "state": 3,
+    "action": 1,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 17,
+    "state": 3,
+    "action": 3,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 18,
+    "state": 3,
+    "action": 0,
+    "reward": -0.1,
+    "next_state": 3
+  },
+  {
+    "step": 19,
+    "state": 3,
+    "action": 1,
+    "reward": -0.1,
+    "next_state": 3
+  }
+]

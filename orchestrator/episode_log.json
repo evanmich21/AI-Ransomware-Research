@@ -1,0 +1,72 @@
+[
+  {
+    "step": 0,
+    "state": 0,
+    "action": 0,
+    "reward": 1,
+    "next_state": 1
+  },
+  {
+    "step": 1,
+    "state": 1,
+    "action": 1,
+    "reward": 0,
+    "next_state": 2
+  },
+  {
+    "step": 2,
+    "state": 2,
+    "action": 2,
+    "reward": 0,
+    "next_state": 3
+  },
+  {
+    "step": 3,
+    "state": 3,
+    "action": 3,
+    "reward": 1,
+    "next_state": 4
+  },
+  {
+    "step": 4,
+    "state": 4,
+    "action": 0,
+    "reward": 0,
+    "next_state": 0
+  },
+  {
+    "step": 5,
+    "state": 0,
+    "action": 1,
+    "reward": 0,
+    "next_state": 1
+  },
+  {
+    "step": 6,
+    "state": 1,
+    "action": 2,
+    "reward": 1,
+    "next_state": 2
+  },
+  {
+    "step": 7,
+    "state": 2,
+    "action": 3,
+    "reward": 0,
+    "next_state": 3
+  },
+  {
+    "step": 8,
+    "state": 3,
+    "action": 0,
+    "reward": 0,
+    "next_state": 4
+  },
+  {
+    "step": 9,
+    "state": 4,
+    "action": 1,
+    "reward": 1,
+    "next_state": 0
+  }
+]
